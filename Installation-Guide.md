@@ -25,7 +25,6 @@ account_sid = 'twilio account sid here' #Twilio Account SID
 auth_token = 'twilio auth token here' #Twilio Auth Token
 twilio_number = 'twilio number here' #Twilio Number
 domain = 'domain.com' # Change this for SMS/Email messages to include your domain.
-
 ```
 
 ### Setup the database
@@ -48,11 +47,18 @@ Once downloaded untar the file and then move the Caddy binary to /usr/bin using 
 
 **Using RHEL/CentOS/Fedora**
 
-
-```yum install caddy```
-
-```dnf install caddy``` 
-
+**RHEL 8/CentOS 8/Fedora**
+```
+dnf install 'dnf-command(copr)'
+dnf copr enable @caddy/caddy
+dnf install caddy
+```
+**RHEL 7/CentOS 7**
+```
+yum install yum-plugin-copr
+yum copr enable @caddy/caddy
+yum install caddy
+```
 ### Modify Caddyfile provided and change the parts that say "yourdomain.com and youremail@domain.com" to your details..
 ```
 queue.yourdomain.com {
