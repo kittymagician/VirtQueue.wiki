@@ -2,6 +2,23 @@ This installation guide aims in helping you setup VirtQueue for production. Flas
 
 It is expected that you have setup a VPS/Server and configured the domain dns to include an A record pointing to your VPS. In this example the sub-domain is used however you may modify the Caddyfile domain to use the root domain without ```queue.```
 
+### Install Git
+**Ubuntu/Debian**
+```sudo apt-get install git```
+
+**CentOS 8/RHEL 8**
+```dnf install git```
+
+**CentOS 7/RHEL 7/**
+```yum install git```
+
+### Install Python 
+**RHEL 8/CentOS 8/Fedora**
+```dnf install python```
+
+**RHEL 7/CentOS 7**
+```yum install python```
+
 ### Create The Folder
 ``` mkdir /var/www ```
 
@@ -34,9 +51,6 @@ You will be prompted to enter a username and password.
 
 Username: must more than 4 charactors and less than 15.
 Password: more than 8 charactors less than 80.
-
-### Install Gunicorn
-```pip3 install gunicorn```
 
 ### Install Caddy
 
