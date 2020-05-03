@@ -12,7 +12,7 @@ It is expected that you have setup a VPS/Server and configured the domain dns to
 git clone the repository: ```https://github.com/kittymagician/VirtQueue.git```
 
 ### Install Dependencies on your server.
-```pip3 -r requirements.txt```
+```pip3 install -r requirements.txt```
 
 ### Sign Up For A Twilio Account (optional)
 Visit https://www.twilio.com/try-twilio, Register an account. Top up the balance and purchase an sms compatible number. You will want to set the mobile phone's sms webhook to your server's hostname. for example domain.com/sms.
