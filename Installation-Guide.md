@@ -106,7 +106,7 @@ run ```droptables.py```
 **Congratulations you have successfully configured and installed the software!**
 
 
-### Customizing the queue
+### Customizing the queue page
 The queue page can be customized in your favorite editor or even notepad. The page is located at ``/templates/queue.html``
 
 Please do not edit the script on the page as it will break the page.
