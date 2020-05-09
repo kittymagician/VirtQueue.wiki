@@ -109,6 +109,8 @@ run ```droptables.py```
 ### Customizing the queue page
 The queue page can be customized in your favorite editor or even notepad. The page is located at ``/templates/queue.html``
 
-Please do not edit the script on the page as it will break the page.
+The map is embedded from [umap](https://umap.openstreetmap.fr/en/) which is part of the open street maps project. It is an open source alternative to Google Maps.
+
+Please do not edit the script on the page as it will break the queue page.
 
 
