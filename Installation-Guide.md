@@ -113,4 +113,7 @@ The map is embedded from [umap](https://umap.openstreetmap.fr/en/) which is part
 
 Please do not edit the script on the page as it will break the queue page.
 
+### Support
+
+If you have any questions feel free to [reach out](https://airtable.com/shrPG35OkHivXOk05). If your reporting a bug please raise an issue in the github repository so that it is visable to others.
 
